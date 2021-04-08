@@ -1,5 +1,16 @@
 #Reporte de primera practica de Git
 
 ##Procedimiento
+Crear una cuenta de GitHub es lo primero que se debe hacer, una vez creada, debes hacer un repositorio donde colocaras toda la información y procedimiento del programa que vayas a crear. Para ingresar documentos a tu repositorio tienes dos posibilidades, hacerlo desde la aplicación o pagina de GitHub o hacerlo desde una terminal en tu computadora, si la opción por la que optas es mediante la terminal lo que debes hacer es lo siguiente:
+
+* Primeramente debes crear un directorio donde guardarás tus archivos.
+* Posteriormente crearás un clon de tu repositorio en ese archivo utilizando el comando "**git clon url**" (el "url" es la dirección de tu repositorio).
+* Ya clonado tu repositorio en tu directorio ya estas listo para enviar y sustraer el contenido de tu repositorio a tu computadora.
+
+Si deseas saber si tu repositorio local (los archivos que están en tu directorio) está a la par que tu repositorio online o viceversa debes utilizar el comando "**git status**". Si el mensaje que te apareció decía que tu repositorio **local** no estaba actualizado debes utilizar el comando "**git pull**" para actualizar tu repositorio **local**. Ahora, si tu actualizaste tu repositorio local y quieres poner al día al repositorio online, primeramente, debes usar el comando "**git add nombre_del_archivo**", esto sirve para añadir el archivo al repositorio, posteriormente usas el comando "**git commit -m "mensaje sobre la actualización"**", es necesario que lleve un mensaje para especificar el cambio que se ha realizado, y finalmente, debes utilizar el comando "**git push**", este ultimo se encarga de actualizar el repositorio online con el o los archivos nuevos.
+
+Usando el comando "**git branch**" podrás ver que estas en el branch **_main_**, las _branch_ son líneas de producción, puedes crear tantas como desees para poder seguir trabajando con tu programa sin la necesidad de alterar el producto directamente (este se encuentra en el _main_ claramente), si deseas crear una nueva branch debes usar el comando "**git branch -b nombre_del_branch**", cuando creas una nueva _branch_ esta se crea con los archivos más recientes del _main_, para cambiar a tu _branch_ debes utilizar el comando "**git checkout nombre_del_branch**", así ya puedes trabajar y modificar sin la necesidad de alterar tu trabajo original que se encuentra en el _main_. Una vez ya hayas terminado de modificar y actualizar tu programa, y crees que ya es hora de incluirlo en el _main_ simplemente debes hacer un _merge_ con tu _branch_, esto lo puedes hacer fácilmente desde la pagina o aplicación de GitHub, o si lo prefieres puedes utilizar el comando "**git merge nombre_del_branch**", esto lo debes hacer desde el _main_, y finalmente utilizarl el comando "**git push**" para actualizar el repositorio online.
 
 ###NOTAS
+Es bueno siempre usar el comando "**git pull**" antes de empezar a modificar tu programa por si alguno de los demás participantes realizó alguna modificación al programa antes de que empezaras a trabajar.
+Si deseas ver que diferencias existen entre tu _branch_ y el _main_, puedes utilizar el comando "**git diff main**", este comando se utiliza desde tu propia branch.
